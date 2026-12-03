@@ -1,4 +1,3 @@
-
 class Solution {
 public:
     int search(vector<int>& nums, int target) {
@@ -13,7 +12,7 @@ public:
                 return mid;
 
             // Left half is sorted
-            if (nums[low] <= nums[mid]) {
+            else if (nums[low] <= nums[mid]) {
 
                 if (target >= nums[low] && target < nums[mid]) {
                     high = mid - 1;
